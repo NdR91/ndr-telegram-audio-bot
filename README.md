@@ -1,16 +1,22 @@
 # Telegram Audio Transcriber Bot
 
+> **Archived project** — This project is no longer maintained. Telegram now
+> offers [built-in voice-to-text](https://telegram.org/blog/similar-channels#voice-to-text-for-everyone)
+> to users without Premium as well, subject to a weekly quota. Premium users
+> can transcribe without that quota. This reduces the need for a separate bot.
+> The repository is kept for reference.
+
 A self-hosted Telegram bot that turns voice notes and audio files into faithful
 text. Configure OpenAI, Gemini, or OpenRouter from the browser, test a draft,
 and activate it before Telegram uses it.
 
 This repository is also a practical experiment in agent-assisted software
-development. The project began as a learning exercise, but the bot is used in
-practice and is maintained as a small, real-world application.
+development. The project began as a learning exercise and was used in
+practice as a small, real-world application.
 
 This checkout contains the V2 implementation through S6 plus the profile
-catalog and fallback amendment, and is still under development, not a
-production release. V2 provides browser setup, authenticated configuration
+catalog and fallback amendment, and was not a production release. V2 provides
+browser setup, authenticated configuration
 and access pages, explicit audio tests, Telegram audio handling, bounded
 metadata-only diagnostics, and operator-run migration procedures. No real
 database migration or external Telegram/provider call was performed during
